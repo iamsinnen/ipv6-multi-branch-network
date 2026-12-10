@@ -17,7 +17,7 @@ A multi-branch enterprise network designed and configured completely with **IPv6
 | HQ LAN                        | `FD12:DB8:1:1::/64`  | `HQD L3` (`Vlan1`: `::1`)       | `HQD 1`, `HQD 2`, `HQD 3`          |
 | Branch A1 LAN                 | `FD12:DB8:1:2::/64`  | `A1 L3` (`Vlan1`: `::1`)        | `A1 1`, `A1 2`, `A1 3`             |
 | Branch 2B LAN                 | `FD12:DB8:1:3::/64`  | `2B L3` (`Vlan1`: `::1`)        | `2B 1`, `2B 2`, `2B 3`             |
-| HQ Switch–Router Link         | `FD12:DB8:10:1::/64` | `HQD L3` (`Gig0/2`: `::1`)      | `HQD EDGE ROUTER` (`Gig0/0`: `::2`)|
+| HQ Switch–Router Link         | `FD12:DB8:10:1::/64` | `HQD L3` (`Vlan13`: `::1`)      | `HQD EDGE ROUTER` (`Gig0/0`: `::2`)|
 | Branch A1 Switch–Router Link  | `FD12:DB8:11:1::/64` | `A1 L3` (`Vlan11`: `::1`)       | `A1 EDGE ROUTER` (`Gig0/0`: `::2`) |
 | Branch 2B Switch–Router Link  | `FD12:DB8:12:1::/64` | `2B L3` (`Vlan12`: `::1`)       | `2B EDGE ROUTER` (`Gig0/0`: `::2`) |
 | WAN: Branch A1 <-> Branch 2B  | `FD12:DB8:14:1::/64` | `A1 EDGE ROUTER` (`Se0/1/0`: `::1`) | `2B EDGE ROUTER` (`Se0/2/1`: `::2`) |
